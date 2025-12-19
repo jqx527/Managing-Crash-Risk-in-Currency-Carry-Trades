@@ -1,0 +1,91 @@
+\begin{table}[!p]
+  \centering
+  \small
+  \renewcommand{\arraystretch}{0.65}
+  \caption{Out-of-sample performance of carry trade strategies across weighting and exposure schemes}
+  \label{tab:carry-weighting-exposure-big}
+  \begin{tabular}{lcccc|c}
+    \toprule
+    & \multicolumn{4}{c|}{\textbf{Carry returns}} & \multicolumn{1}{c}{\textbf{Performance}} \\
+    \cmidrule(lr){2-5} \cmidrule(lr){6-6}
+    \textbf{Model} & \textbf{Mean} & \textbf{Std} & \textbf{Skew} & \textbf{Kurtosis} & \textbf{Sharpe} \\
+    \midrule
+    \multicolumn{6}{l}{\textbf{Panel A: $w_{i,t}=s_{i,t}$}} \\
+    Naïve & 0.0110 & 0.0724 & 1.0530 & 14.7044 & 0.5284 \\
+    Momentum & 0.0150 & 0.0993 & 0.9745 & 14.4185 & 0.5243 \\
+    ECM & 0.0163 & 0.0856 & 0.4741 & 12.8319 & 0.6603 \\
+    VECM & 0.0133 & 0.0822 & 0.7594 & 17.0513 & 0.5592 \\
+    TECM & 0.0141 & 0.0734 & 1.3018 & 16.1497 & 0.6643 \\
+    HERS-1 & 0.0089 & 0.0915 & -0.8120 & 16.5024 & 0.3380 \\
+    HERS-2 & 0.0121 & 0.0838 & 1.2412 & 20.7746 & 0.4994 \\
+    \midrule
+    \multicolumn{6}{l}{\textbf{Panel B: $w_{i,t}=w_{i,t}^{T}$}} \\
+    Naïve & 0.0072 & 0.0569 & -0.4931 & 1.4310 & 0.4402 \\
+    Momentum & 0.0068 & 0.0577 & -0.6097 & 2.8339 & 0.4073 \\
+    ECM & 0.0090 & 0.0527 & 0.1347 & 4.0126 & 0.5931 \\
+    VECM & 0.0092 & 0.0553 & 0.1287 & 4.0580 & 0.5773 \\
+    TECM & 0.0103 & 0.0463 & 0.5227 & 2.0724 & 0.7721 \\
+    HERS-1 & 0.0109 & 0.0859 & -0.4204 & 12.1018 & 0.4375 \\
+    HERS-2 & 0.0123 & 0.0709 & 0.4549 & 3.4216 & 0.5990 \\
+    \midrule
+    \multicolumn{6}{l}{\textbf{Panel C: $\tilde{w}_{i,t}=s_{i,t}/\sum_j |s_{j,t}|$}} \\
+    Naïve & 0.0097 & 0.0637 & -0.3064 & 2.1218 & 0.5293 \\
+    Momentum & 0.0099 & 0.0712 & -0.2238 & 3.2693 & 0.4811 \\
+    ECM & 0.0104 & 0.0613 & -0.4085 & 6.5421 & 0.5876 \\
+    VECM & 0.0090 & 0.0557 & -0.0402 & 7.1489 & 0.5612 \\
+    TECM & 0.0088 & 0.0498 & 0.1930 & 6.5103 & 0.6135 \\
+    HERS-1 & 0.0086 & 0.0539 & -0.3438 & 6.4526 & 0.5551 \\
+    HERS-2 & 0.0090 & 0.0545 & -0.3381 & 6.5979 & 0.5716 \\
+    \midrule
+    \multicolumn{6}{l}{\textbf{Panel D: $\tilde{w}_{i,t}=w^{R}_{i,t}/\sum_j |w^{R}_{j,t}|$}} \\
+    Naïve & 0.0037 & 0.0311 & -1.3250 & 4.6256 & 0.4114 \\
+    Momentum & 0.0037 & 0.0334 & -1.2595 & 5.1489 & 0.3791 \\
+    ECM & 0.0035 & 0.0280 & -0.6430 & 2.8840 & 0.4329 \\
+    VECM & 0.0036 & 0.0274 & -0.0169 & 3.2824 & 0.4615 \\
+    TECM & 0.0040 & 0.0240 & 0.0668 & 2.6439 & 0.5710 \\
+    HERS-1 & 0.0029 & 0.0266 & -0.1069 & 3.5170 & 0.3742 \\
+    HERS-2 & 0.0032 & 0.0279 & 0.0241 & 3.5066 & 0.3952 \\
+    \midrule
+    \multicolumn{6}{l}{\textbf{Panel E: $\tilde{w}_{i,t}=w^{T}_{i,t}/\sum_j |w^{T}_{j,t}|$}} \\
+    Naïve & 0.0077 & 0.0558 & -0.4744 & 1.1947 & 0.4771 \\
+    Momentum & 0.0085 & 0.0579 & -0.2505 & 1.7176 & 0.5087 \\
+    ECM & 0.0088 & 0.0507 & -0.2188 & 3.0598 & 0.6036 \\
+    VECM & 0.0096 & 0.0526 & -0.2680 & 3.6954 & 0.6302 \\
+    TECM & 0.0099 & 0.0487 & 0.1075 & 2.3922 & 0.7031 \\
+    HERS-1 & 0.0125 & 0.0796 & -0.8253 & 8.0736 & 0.5461 \\
+    HERS-2 & 0.0113 & 0.0749 & -0.9661 & 9.7145 & 0.5222 \\
+    \midrule
+    \multicolumn{6}{l}{\textbf{Panel F: $\tilde{w}_{i,t}=w^S_{i,t}/\left(\sum_j (w^S_{j,t})^2\right)^{1/2}$}} \\
+    Naïve & 0.0039 & 0.0360 & -0.5031 & 1.4681 & 0.3727 \\
+    Momentum & 0.0041 & 0.0389 & -0.3850 & 2.3797 & 0.3614 \\
+    ECM & 0.0043 & 0.0291 & 0.1308 & 5.2584 & 0.5091 \\
+    VECM & 0.0038 & 0.0286 & 0.1696 & 3.4685 & 0.4663 \\
+    TECM & 0.0044 & 0.0239 & 0.2294 & 1.7516 & 0.6309 \\
+    HERS-1 & 0.0038 & 0.0299 & 0.2708 & 4.5124 & 0.4368 \\
+    HERS-2 & 0.0043 & 0.0286 & 0.4493 & 3.0699 & 0.5220 \\
+    \midrule
+    \multicolumn{6}{l}{\textbf{Panel G: $\tilde{w}_{i,t}=s_{i,t}/\left(\sum_j (s_{j,t})^2\right)^{1/2}$}} \\
+    Naïve & 0.0087 & 0.0654 & -0.5595 & 1.5205 & 0.4609 \\
+    Momentum & 0.0082 & 0.0688 & -0.5570 & 2.5645 & 0.4133 \\
+    ECM & 0.0093 & 0.0565 & -0.5463 & 4.5095 & 0.5689 \\
+    VECM & 0.0080 & 0.0504 & -0.1661 & 3.2859 & 0.5502 \\
+    TECM & 0.0083 & 0.0445 & 0.0177 & 3.8361 & 0.6431 \\
+    HERS-1 & 0.0077 & 0.0501 & -0.2270 & 3.3054 & 0.5330 \\
+    HERS-2 & 0.0083 & 0.0501 & -0.1327 & 3.6006 & 0.5745 \\
+    \midrule
+    \multicolumn{6}{l}{\textbf{Panel H: $\tilde{w}_{i,t}=w^T_{i,t}/\left(\sum_j (w^T_{j,t})^2\right)^{1/2}$}} \\
+    Naïve & 0.0074 & 0.0561 & -0.5025 & 1.2765 & 0.4589 \\
+    Momentum & 0.0076 & 0.0574 & -0.4427 & 2.0352 & 0.4586 \\
+    ECM & 0.0089 & 0.0516 & -0.0730 & 3.4072 & 0.6010 \\
+    VECM & 0.0095 & 0.0526 & 0.0507 & 2.6390 & 0.6230 \\
+    TECM & 0.0101 & 0.0469 & 0.3402 & 1.7772 & 0.7495 \\
+    HERS-1 & 0.0127 & 0.0767 & 0.0125 & 3.4443 & 0.5726 \\
+    HERS-2 & 0.0122 & 0.0693 & 0.1999 & 2.6122 & 0.6104 \\
+    \bottomrule
+  \end{tabular}
+  \vspace{0.5em}
+  \begin{minipage}{\linewidth}
+    \footnotesize
+    Notes: Each panel corresponds to a portfolio construction rule shown in the panel header. $w^T_{i,t}$, $w^R_{i,t}$, and $w^S_{i,t}$ denote thresholded, rank-normalized, and sign-based weights, respectively, while $s_{i,t}$ denotes the raw signal. Gross-normalized weights satisfy $\sum_i | \tilde{w}_{i,t} | = 1$, and L2-normalized weights satisfy $\left(\sum_i \tilde{w}_{i,t}^2\right)^{1/2}=1$. Statistics are computed from monthly out-of-sample (January 2005 - September 2025) returns.
+  \end{minipage}
+\end{table}

@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Performance by Currency Class}
+  \label{tab:currency-class-performance}
+  \begin{tabular}{lccc|ccc|ccc}
+    \toprule
+    & \multicolumn{3}{c|}{\textbf{Safe-Haven}} & \multicolumn{3}{c|}{\textbf{Neutral}} & \multicolumn{3}{c}{\textbf{EM}} \\
+    \cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10}
+    \textbf{Model} & Mean & Std & Sharpe & Mean & Std & Sharpe & Mean & Std & Sharpe \\
+    \midrule
+    \multicolumn{10}{l}{$w_{i,t}=\mathrm{sign}(s_{i,t})$} \\
+    Naïve & -0.0018 & 0.0529 & -0.1147 & 0.0018 & 0.0443 & 0.1385 & 0.0057 & 0.0422 & 0.4703 \\
+    TECM & 0.0011 & 0.0528 & 0.0702 & 0.0035 & 0.0429 & 0.2851 & 0.0072 & 0.0331 & 0.7539 \\
+    HERS-2 & 0.0006 & 0.0570 & 0.0393 & 0.0046 & 0.0444 & 0.3573 & 0.0067 & 0.0394 & 0.5926 \\
+    \midrule
+    \multicolumn{10}{l}{$w_{i,t}=w_{i,t}^{T}$} \\
+    TECM & -0.0041 & 0.0892 & -0.1574 & 0.0071 & 0.0582 & 0.4237 & 0.0141 & 0.0601 & 0.8102 \\
+    HERS-2 & -0.0040 & 0.1421 & -0.0986 & 0.0060 & 0.0799 & 0.2598 & 0.0174 & 0.0902 & 0.6684 \\
+    \midrule
+    \multicolumn{10}{l}{$\tilde{w}_{i,t}=w^T_{i,t}/\left(\sum_j (w^T_{j,t})^2\right)^{1/2}$} \\
+    TECM & -0.0040 & 0.0881 & -0.1578 & 0.0072 & 0.0571 & 0.4395 & 0.0137 & 0.0612 & 0.7775 \\
+    HERS-2 & -0.0042 & 0.1221 & -0.1178 & 0.0065 & 0.0663 & 0.3417 & 0.0171 & 0.0906 & 0.6535 \\
+    \bottomrule
+  \end{tabular}
+  \vspace{0.5em}
+  \begin{minipage}{\linewidth}
+    \footnotesize
+    Notes: Portfolios are decomposed by currency classification (safe-haven, neutral, and emerging market). Moments are computed from monthly out-of-sample (January 2005 - September 2025) returns attributable to each group under the stated weighting scheme.
+  \end{minipage}
+\end{table}

@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+  \centering
+  \small
+  \caption{Performance by VIX Regime}
+  \label{tab:regime-performance}
+  \begin{tabular}{lccc|ccc}
+    \toprule
+    & \multicolumn{3}{c|}{\textbf{High VIX}} & \multicolumn{3}{c}{\textbf{Low VIX}} \\
+    \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+    \textbf{Model} & Mean & Std & Sharpe & Mean & Std & Sharpe \\
+    \midrule
+    \multicolumn{7}{l}{$w_{i,t}=\mathrm{sign}(s_{i,t})$} \\
+    Naïve & -0.0231 & 0.0595 & -1.3455 & 0.0057 & 0.0340 & 0.5761 \\
+    TECM & 0.0079 & 0.0428 & 0.6416 & 0.0054 & 0.0262 & 0.7116 \\
+    HERS-2 & 0.0212 & 0.0538 & 1.3635 & 0.0045 & 0.0307 & 0.5042 \\
+    \midrule
+    \multicolumn{7}{l}{$w_{i,t}=w_{i,t}^{T}$} \\
+    TECM & 0.0146 & 0.0836 & 0.6044 & 0.0101 & 0.0438 & 0.7991 \\
+    HERS-2 & 0.0272 & 0.1578 & 0.5982 & 0.0115 & 0.0639 & 0.6233 \\
+    \midrule
+    \multicolumn{7}{l}{$\tilde{w}_{i,t}=w^T_{i,t}/\left(\sum_j (w^T_{j,t})^2\right)^{1/2}$} \\
+    TECM & 0.0124 & 0.0810 & 0.5309 & 0.0100 & 0.0447 & 0.7776 \\
+    HERS-2 & 0.0237 & 0.1242 & 0.6611 & 0.0116 & 0.0656 & 0.6139 \\
+    \bottomrule
+  \end{tabular}
+  \vspace{0.5em}
+  \begin{minipage}{\linewidth}
+    \footnotesize
+    Notes: The sample is split into High-VIX and Low-VIX months using the regime definition described in the text. Statistics are computed from monthly out-of-sample (January 2005 - September 2025) returns within each regime.
+  \end{minipage}
+\end{table}
